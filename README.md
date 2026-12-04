@@ -77,4 +77,8 @@ Validation compared a fresh MYC(1–70) analysis with saved caches, checked MYC(
 
 The 01, 02, and 03 notebooks and Python modules provide the current workflow. Real Jupyter kernel runs passed for all three current notebooks. The long Detailed panel plotting code can be split further without changing the validated default figures. Independent replicate simulations and between-replicate statistics are planned separately.
 
+## Planned work
+
+I plan to add support for independently generated repeat simulations. Each repeat will have its own identity, analysis outputs, and caches. I then plan to add summaries and statistical comparisons across repeats, choosing an appropriate summary for each analysis measure. This is future work; the current release analyses one simulation per construct at a time.
+
 Software is licensed under MIT; see `LICENSE`. Research data and source research materials are separate from this software license.
