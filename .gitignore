@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+run/*
+!run/README.md
+*.pdb
+*.dcd
+*.xtc
+*.trr
+*.npz
