@@ -1,0 +1,15 @@
+{
+  "construct": "MYC(1–350)",
+  "molecules": 100,
+  "frames": 174,
+  "source_manifest_lcp_s": 8,
+  "validated_lcp_s_used": 40,
+  "raw_dcd_opened": false,
+  "raw_contact_search_rerun": false,
+  "tables_written": 40,
+  "saved_tables_compared": 39,
+  "saved_tables_matching": 39,
+  "differences": [],
+  "original_inventory_files_rechecked": 3119,
+  "original_inventory_changes": []
+}

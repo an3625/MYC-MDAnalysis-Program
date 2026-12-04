@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-01",
+  "source": "development/lcp_pilot/run/Multi_frame_analysis_1.8_batch_outputs",
+  "cross_construct_report": "development/lcp_pilot/run/cross_construct_direct_trial",
+  "reference": "development/lcp_pilot/run/Multi_frame_analysis_1.9_thesis_outputs",
+  "generated": "development/lcp_pilot/run/visualisation_trial_2026_12_01",
+  "method": "SHA-256 of PNG bytes",
+  "generated_pngs_matching_reference": 17,
+  "matches": [
+    {
+      "file": "appendix_pages/Appendix_MYC_1-350.png",
+      "sha256": "d7c9cdd0d2daf5bf4bf6af530ed3386ffd1f80694eb57930055f9624c857941d"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_1-70.png",
+      "sha256": "f9777469844f4606f01971729ddddcc8264cf672e75fe19c7598faded297e3f9"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_101-170.png",
+      "sha256": "dc2eb0587fe38991a1c775b148b76be66942add83a676c1719088ab6ea8b67e0"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_11-80.png",
+      "sha256": "11d20e94c4a6613822e1e483466bf1e7a3b5aeaf94617cd032cb5a1378783d2c"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_21-90.png",
+      "sha256": "8918355e357e36ae2e81baffb4a64ab0836d4016cbe4afb72dbe721829e6d1a6"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_231-300.png",
+      "sha256": "e1029267ff923c16e732748f8bb93b3514ea1ab71fc90ed38084af58eb1347c6"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_31-100.png",
+      "sha256": "b3f8fd13ade6a89aa6ac39dd4de3bb264b6bce663c098e23cbf58fcb90ef07a0"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_41-110.png",
+      "sha256": "8e89dedc22cf22b19a08cdf5af089668e61dcf2ea8acd1a1d4b3593cb4a95ed1"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_51-120.png",
+      "sha256": "0a7e7cc1e4cb9a40e4a8ca63784a80820908779076542b982c9fd4e2558d880b"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_61-130.png",
+      "sha256": "b4abde40a3228805fbc5827d60069005705d6841ec33cc710a64ba3f6d5451f4"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_71-140.png",
+      "sha256": "0b206f386f0150495e4c9ee4ebbf9c9d24869da35494b7e6e66423263d838008"
+    },
+    {
+      "file": "appendix_pages/Appendix_MYC_91-160.png",
+      "sha256": "3fc5bcb3b548d703469c66bc3af068c83b92dd5d0bd04dd70b03c07c06a730f0"
+    },
+    {
+      "file": "figures/Figure_1_assembly_behaviour.png",
+      "sha256": "3e5b3b0bad739a9b0bd32184cfe438239fc4087f34efdd8056189c160af3323a"
+    },
+    {
+      "file": "figures/Figure_2_conformation_and_secondary_structure.png",
+      "sha256": "4cbf7e8f3f051c97bf3915e321f3818dd67ecf46b4a94f73b535f11006646451"
+    },
+    {
+      "file": "figures/Figure_3_detailed_contact_metrics.png",
+      "sha256": "35f33518ec5e02fa7bb736166a4c9fc15fd1f7d7b73f4977c9a7a8120f72a08c"
+    },
+    {
+      "file": "figures/Figure_4_consensus_hotspot_landscape.png",
+      "sha256": "4cdc7962737b64915400a4dbf7694a566ffe01069c9c9df04765fd8ece5b3f35"
+    },
+    {
+      "file": "figures/Figure_6_optional_intra_inter_redistribution.png",
+      "sha256": "f290223e0e4b93a2ed6af8c4ee51c3b4b24c7adea3e3216aee9a5a37957e8c40"
+    }
+  ],
+  "original_files_checked_by_size_and_mtime": 3119,
+  "original_files_changed_by_size_or_mtime": [],
+  "notebook_interface_check": "Three code cells executed in-process with selections 1,4 and MYC_231-300. A separate Jupyter kernel launch was unavailable because local socket binding was denied.",
+  "original_reference": "MYC-MD_Batch_analysis/Multi_frame_analysis_1.9_thesis_outputs",
+  "generated_pngs_matching_original_reference": 17
+}

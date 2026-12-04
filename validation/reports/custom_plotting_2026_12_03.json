@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "notebook": "notebooks/02_visualisation.ipynb",
+  "mode": "optional user-editable figure from saved 2.0 CSV; default remains off",
+  "jupyter_execution": "passed",
+  "panels": 2,
+  "plotted_rows_per_panel": [
+    70,
+    70
+  ],
+  "custom_outputs": [
+    "custom_contact_occupancy.png",
+    "custom_contact_occupancy.pdf",
+    "custom_figure_record.json"
+  ],
+  "source": "cross_construct_per_residue_occupancy.csv",
+  "default_assembly_png_byte_identical_to_historical": true,
+  "original_research_files_changed": 0,
+  "thin_notebooks_nbformat_validated": 3,
+  "historical_archive_notebooks_nbformat_validated": 6
+}

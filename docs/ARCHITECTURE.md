@@ -1,0 +1,9 @@
+# Project architecture
+
+`src/myc_md/` contains the scientific calculations and output readers. `run_direct.py` selects one PDB/DCD pair per construct, checks existing outputs, and runs missing analysis through these Python modules. `repair_core.py` and `repair_table.py` handle one guarded repair at a time. `run_cross_construct.py` builds/reuses numerical report tables from per-system outputs.
+
+The notebooks are small user interfaces. `01_analysis_and_qc.ipynb` selects simulations and saves standard QC figures. `02_visualisation.ipynb` offers Overview and Detailed figure collections, reading saved analysis outputs. It automatically locates a nearby saved-results folder or asks for its path. `03_epsilon_sensitivity.ipynb` runs the established epsilon sweep from saved PBC molecule-centre caches. Presentation and sensitivity never reopen raw trajectories.
+
+`tests/` runs without research data. `validation/test_saved_outputs.py` checks supplied saved outputs when paths are configured. `validation/reports/` contains recorded comparisons from the original project; its research-workspace paths are historical provenance. Local inputs and generated results belong under `run/` and are excluded from Git.
+
+The Detailed presentation renderer is a validated, long parity extraction. Its cached-output discovery/loading, cross-construct table preparation, and LCP display helpers now live in `presentation_cache.py`, `presentation_consensus.py`, and `presentation_lcp.py`. The remaining validated panel plotting code is still long. The notebook offers a separate editable plotting cell that reads saved tables, while exact output comparisons protect the defaults. Further splitting of the default plotting code can follow the first public version. Repeat-simulation identities and between-repeat statistics are a later extension.

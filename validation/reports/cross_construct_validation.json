@@ -1,0 +1,58 @@
+{
+  "systems": [
+    "MYC_1-70",
+    "MYC_1-350",
+    "MYC_11-80",
+    "MYC_21-90",
+    "MYC_31-100",
+    "MYC_41-110",
+    "MYC_51-120",
+    "MYC_61-130",
+    "MYC_71-140",
+    "MYC_91-160",
+    "MYC_101-170",
+    "MYC_231-300"
+  ],
+  "scientific_tables_compared": 9,
+  "scientific_tables_byte_identical": 9,
+  "comparisons": [
+    {
+      "table": "Figure_3_top_pair_metrics.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "Supplementary_top_5_pairs_all_constructs.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "Table_1_comprehensive_region_summary.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "Table_2_simulation_summary.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "contact_metric_definitions.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "cross_construct_per_residue_occupancy.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "cross_window_residue_pair_consensus.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "simulation_detected_hotspot_regions.csv",
+      "byte_identical": true
+    },
+    {
+      "table": "stitched_window_consensus_profile.csv",
+      "byte_identical": true
+    }
+  ],
+  "original_inventory_files_rechecked": 3119,
+  "original_inventory_changes": []
+}

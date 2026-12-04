@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "change": "Moved 2.0 saved-output discovery/loading, cross-construct consensus tables, and cached-LCP presentation helpers into presentation_cache.py, presentation_consensus.py, and presentation_lcp.py. Scientific calculations and panel plotting statements retain their established settings.",
+  "reference": "development/lcp_pilot/run/presentation_2_0_direct_main_trial_3 and presentation_2_0_direct_optional_trial_3",
+  "main_png_csv_byte_identical": 19,
+  "optional_png_csv_byte_identical": 58,
+  "main_optional_png_csv_mismatches": 0,
+  "approved_cr1_png_byte_identical": true,
+  "portable_tests_passed": 5,
+  "original_research_files_checked": 3119,
+  "original_research_files_changed": 0,
+  "notes": "PDFs were not byte-compared because export metadata can differ. Optional Excel outputs were absent in both reference and candidate environment.",
+  "saved_output_tests_passed": 3,
+  "final_renderer_lines": 4987,
+  "extractions": [
+    "presentation_cache.py",
+    "presentation_consensus.py",
+    "presentation_lcp.py"
+  ]
+}

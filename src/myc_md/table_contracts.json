@@ -1,0 +1,203 @@
+{
+  "tables/biological_residue_mapping.csv": {
+    "writer_cell": 4,
+    "format": "csv",
+    "columns": [
+      "Local index",
+      "MYC residue position",
+      "Residue name",
+      "One-letter code",
+      "Display label"
+    ]
+  },
+  "tables/pbc_molecule_cogs.csv": {
+    "writer_cell": 8,
+    "format": "csv",
+    "columns": [
+      "Frame",
+      "Time (ns)",
+      "Molecule index",
+      "Molecule ID",
+      "COG x (Å)",
+      "COG y (Å)",
+      "COG z (Å)"
+    ]
+  },
+  "tables/cog_cluster_metrics_by_frame.csv": {
+    "writer_cell": 10,
+    "format": "csv",
+    "columns": [
+      "Frame",
+      "Time (ns)",
+      "Largest cluster size",
+      "Second-largest cluster size",
+      "Non-monomer cluster count",
+      "Monomer count",
+      "Molecules in non-monomer clusters",
+      "Fraction of molecules clustered (%)",
+      "Eligible same-cluster molecule pairs"
+    ]
+  },
+  "tables/cluster_rg_against_size.csv": {
+    "writer_cell": 14,
+    "format": "csv",
+    "columns": [
+      "Frame",
+      "Time (ns)",
+      "COG cluster label",
+      "Cluster size",
+      "Assembly COG Rg (Å)",
+      "Median single-chain CA Rg (Å)",
+      "Single-chain CA Rg Q1 (Å)",
+      "Single-chain CA Rg Q3 (Å)",
+      "Simple density proxy n/Rg^3"
+    ]
+  },
+  "tables/cluster_rg_size_summary.csv": {
+    "writer_cell": 14,
+    "format": "csv",
+    "columns": [
+      "Cluster size",
+      "cluster_observations",
+      "median_assembly_rg_A",
+      "median_chain_rg_A"
+    ]
+  },
+  "tables/single_chain_rg_by_population.csv": {
+    "writer_cell": 14,
+    "format": "csv",
+    "columns": [
+      "Population",
+      "count",
+      "median",
+      "mean",
+      "std"
+    ]
+  },
+  "tables/dssp_population_summary.csv": {
+    "writer_cell": 17,
+    "format": "csv",
+    "columns": [
+      "Population",
+      "Molecule-frame observations",
+      "Helix propensity (%)",
+      "Beta propensity (%)",
+      "Coil propensity (%)"
+    ]
+  },
+  "tables/dssp_per_residue_propensity.csv": {
+    "writer_cell": 17,
+    "format": "csv",
+    "columns": [
+      "Population",
+      "Residue index",
+      "Residue position",
+      "Residue",
+      "Helix propensity (%)",
+      "Beta propensity (%)",
+      "Coil propensity (%)",
+      "Molecule-frame observations"
+    ]
+  },
+  "tables/dssp_propensity_against_exact_cluster_size_assembly_weighted.csv": {
+    "writer_cell": 18,
+    "format": "csv",
+    "columns": [
+      "Cluster size",
+      "cluster_frame_observations",
+      "mean_helix_propensity_percent",
+      "median_helix_propensity_percent",
+      "SD_helix_propensity_percent",
+      "SEM_helix_propensity_percent",
+      "mean_beta_propensity_percent",
+      "median_beta_propensity_percent",
+      "SD_beta_propensity_percent",
+      "SEM_beta_propensity_percent",
+      "mean_coil_propensity_percent",
+      "median_coil_propensity_percent",
+      "SD_coil_propensity_percent",
+      "SEM_coil_propensity_percent"
+    ]
+  },
+  "tables/inter_residue_pair_persistence_breadth_frequency.csv": {
+    "writer_cell": 28,
+    "format": "csv",
+    "columns": [
+      "Cutoff (Å)",
+      "Residue i index",
+      "Residue j index",
+      "Residue i position",
+      "Residue j position",
+      "Residue i",
+      "Residue j",
+      "Pair label",
+      "Pair-frame event count",
+      "Frames with contact",
+      "Total analysed frames",
+      "Eligible-population frames",
+      "Persistence across all frames (%)",
+      "Persistence across eligible frames (%)",
+      "Breadth when present (%)",
+      "Pooled pair-frame frequency (%)",
+      "Equal-frame pair prevalence (%)",
+      "Frequency among directly contacting pair-frames (%)",
+      "Mean molecule-pair count when present",
+      "Maximum molecule pairs in one frame",
+      "First detected frame",
+      "First detected time (ns)",
+      "Last detected frame",
+      "Last detected time (ns)"
+    ]
+  },
+  "tables/inter_per_residue_copy_frame_occupancy.csv": {
+    "writer_cell": 28,
+    "format": "csv",
+    "columns": [
+      "Cutoff (Å)",
+      "Residue index",
+      "Residue position",
+      "Residue",
+      "Engaged clustered copy-frame count",
+      "Clustered copy-frame denominator",
+      "Pooled copy-frame occupancy (%)",
+      "Equal-frame copy prevalence (%)",
+      "Frames engaged somewhere",
+      "System frame occupancy (%)"
+    ]
+  },
+  "tables/inter_contact_matrices.npz": {
+    "writer_cell": 30,
+    "format": "npz"
+  },
+  "tables/intramolecular_residue_pair_occupancy.csv": {
+    "writer_cell": 38,
+    "format": "csv",
+    "columns": [
+      "Cutoff (Å)",
+      "Population",
+      "Residue i index",
+      "Residue j index",
+      "Residue i",
+      "Residue j",
+      "Pair label",
+      "Molecule-frame observations",
+      "Molecule-frames containing contact",
+      "Intramolecular molecule-frame occupancy (%)",
+      "Sequence separation"
+    ]
+  },
+  "tables/intramolecular_monomer_clustered_comparison.csv": {
+    "writer_cell": 39,
+    "format": "csv",
+    "columns": [
+      "Pair label",
+      "Residue i index",
+      "Residue j index",
+      "All MYC copies",
+      "COG monomers",
+      "Non-monomer COG clusters",
+      "Clustered minus monomer (percentage points)",
+      "Absolute change (percentage points)"
+    ]
+  }
+}

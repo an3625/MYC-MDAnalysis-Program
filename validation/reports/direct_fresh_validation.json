@@ -1,0 +1,30 @@
+{
+  "npz_exact": 9,
+  "npz_compared": 9,
+  "csv_matching": 38,
+  "csv_compared": 40,
+  "missing": [],
+  "npz_differences": [],
+  "csv_differences": [
+    {
+      "file": "output_inventory.csv",
+      "rows_equal": false,
+      "columns_equal": true,
+      "differences": {}
+    },
+    {
+      "file": "tables/trajectory_summary.csv",
+      "rows_equal": true,
+      "columns_equal": true,
+      "differences": {
+        "Value": {
+          "text_changed": true
+        }
+      }
+    }
+  ],
+  "bookkeeping_differences_only": true,
+  "original_inventory_entries_present": 44,
+  "original_inventory_files_rechecked": 3119,
+  "original_inventory_changes": []
+}

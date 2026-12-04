@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "notebook": "notebooks/02_visualisation.ipynb",
+  "user_facing_collections": [
+    "Overview",
+    "Detailed"
+  ],
+  "automatic_saved_constructs_found": 12,
+  "overview_report_found": true,
+  "overview_jupyter_run": "passed",
+  "detailed_jupyter_run": "passed",
+  "overview_assembly_png_matches_saved_original": true,
+  "detailed_assembly_png_matches_saved_original": true,
+  "typed_prompt_paths_passed": [
+    "Overview assembly; appendix none",
+    "Detailed assembly"
+  ],
+  "new_outputs_only_under_candidate_run": true,
+  "original_research_files_changed": 0,
+  "workspace_root_discovery_test": "passed",
+  "portable_tests_passed": 5,
+  "saved_output_tests_passed": 3,
+  "original_research_files_checked": 3119
+}

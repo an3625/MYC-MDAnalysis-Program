@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "issue": "The optional custom example expected a cross-construct CSV produced only by the Detailed figure collection, so Overview followed by custom plotting raised FileNotFoundError.",
+  "change": "The example now reads the existing MYC_61-130 and MYC_91-160 per-simulation contact CSVs directly, and the final cell asks yes or no unless MAKE_CUSTOM_FIGURE is explicitly set.",
+  "overview_then_custom_real_jupyter_execution": "passed",
+  "yes_and_no_prompt_branches": "passed in process",
+  "plotted_rows_per_panel": [70, 70],
+  "custom_png_byte_identical_to_previous_detailed_example": true,
+  "custom_png_sha256": "a8cb593fe4ec4f9a036690824cb17c40bea66e58d0be1a9460054c0c5b27e25f",
+  "original_research_files_checked": 3119,
+  "original_research_files_changed_by_size_or_mtime": 0
+}

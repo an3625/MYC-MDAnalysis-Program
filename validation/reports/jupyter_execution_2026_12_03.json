@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "execution": "Actual Jupyter kernels via nbclient, using temporary in-memory copies with fixed selections; source notebooks unchanged",
+  "analysis_01": "previewed MYC_1-70 without running analysis",
+  "visualisation_02_2_0": "assembly panel executed; PNG byte-identical to original saved 2.0 image",
+  "visualisation_02_1_9": "figure 1 executed; PNG byte-identical to original saved 1.9 image",
+  "sensitivity_03": "MYC_1-70 selected and executed; 205 per-frame and 5 late-summary rows have identical parsed values to historical 2.1 tables",
+  "executed_notebook_copies": "development/repository_candidate/run/jupyter_checks_2026_12_03 (ignored by Git)",
+  "original_files_checked": 3119,
+  "original_files_changed": 0,
+  "note": "Fixed selections covered both visualisation branches. Live keyboard input prompts were not manually exercised; their parsing branches were exercised in-process earlier."
+}

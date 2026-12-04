@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-01",
+  "source": "development/lcp_pilot/run/Multi_frame_analysis_1.8_batch_outputs",
+  "direct_all_output": "development/lcp_pilot/run/sensitivity_direct_trial",
+  "direct_single_output": "development/lcp_pilot/run/sensitivity_one_system_trial",
+  "historical_output": "MYC-MD_Batch_analysis/Multi_frame_analysis_2.1_epsilon_sensitivity_outputs",
+  "historical_constructs": 11,
+  "current_constructs": 12,
+  "added_construct": "MYC_231-300",
+  "historical_per_frame_rows_matching_current_subset": 6290,
+  "historical_late_summary_rows_matching_current_subset": 55,
+  "single_construct_per_frame_rows_matching": 205,
+  "single_construct_late_summary_rows_matching": 5,
+  "rank_stability_max_difference_after_historical_subset": 1.1102230246251565e-16,
+  "scientific_settings": {
+    "epsilon_A": [
+      40,
+      45,
+      50,
+      55,
+      60
+    ],
+    "primary_epsilon_A": 50,
+    "min_samples": 1,
+    "late_window_start_ns": 350
+  },
+  "note": "The current all-construct figure and rank table include MYC(231\u2013300), which is absent from the saved 11-construct report; they are expected to differ.",
+  "regression_suite": "32 tests, zero failures/errors/skips",
+  "original_files_checked_by_size_and_mtime": 3119,
+  "original_files_changed_by_size_or_mtime": [],
+  "notebook_preview": "03_epsilon_sensitivity.ipynb previewed MYC_1-70 in-process without running DBSCAN",
+  "clean_installed_environment": "Generated selected MYC(1\u201370) sensitivity in a temporary isolated output directory",
+  "periodic_boundary_unit_check": "Two molecules 0.4 \u00c5 apart across a 10 \u00c5 periodic box edge form one two-molecule DBSCAN cluster at epsilon 0.5 \u00c5, min_samples 1"
+}
